@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visual Identity & Share Carton Showcase</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warmCream: '#FBF4EA',
+            softOat: '#F1E3CE',
+            espresso: '#3B2314',
+            cocoa: '#6E442B',
+            amberHoney: '#D97724',
+            terracotta: '#C85A32'
+          },
+          fontFamily: {
+            display: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            hand: ['Caveat', 'cursive']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F6ECE0;
+      color: #3B2314;
+    }
+    .paper-grain {
+      background-image: radial-gradient(rgba(59, 35, 20, 0.04) 1px, transparent 0);
+      background-size: 16px 16px;
+    }
+    .box-shadow-warm {
+      box-shadow: 0 18px 40px -15px rgba(59, 35, 20, 0.16), 0 4px 12px -4px rgba(59, 35, 20, 0.08);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-amberHoney/20 selection:text-espresso">
+  <!-- Main Container -->
+  <div class="min-h-screen paper-grain py-8 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-6xl mx-auto space-y-10">
+
+      <!-- Header Banner -->
+      <header class="bg-warmCream border border-cocoa/15 rounded-3xl p-6 sm:p-10 box-shadow-warm">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div class="space-y-3 max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-softOat border border-cocoa/15 text-xs font-semibold tracking-wide uppercase text-cocoa">
+              <span class="w-2 h-2 rounded-full bg-amberHoney"></span>
+              Visual Identity System • Friday Share Drop
+            </div>
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso tracking-tight leading-tight">
+              Homely Warmth, Made for Sharing.
+            </h1>
+            <p class="text-cocoa text-base sm:text-lg leading-relaxed">
+              A cream-led, cocoa-grounded visual language designed for Nigerian egg rolls, puff-puff, and buns—built for dorm rooms, gaming squads, gossip sessions, WFH desks, and family tables.
+            </p>
+          </div>
+
+          <!-- Quick Brand Pillars -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-3 shrink-0">
+            <div class="bg-softOat/70 border border-cocoa/10 rounded-2xl px-4 py-3">
+              <div class="text-xs uppercase tracking-wider text-cocoa font-semibold">Core Ethos</div>
+              <div class="font-display text-lg font-bold text-espresso">Sharing Is Caring</div>
+            </div>
+            <div class="bg-softOat/70 border border-cocoa/10 rounded-2xl px-4 py-3">
+              <div class="text-xs uppercase tracking-wider text-cocoa font-semibold">Weekly Ritual</div>
+              <div class="font-display text-lg font-bold text-espresso">Fri • 5–7 PM Gates</div>
+            </div>
+            <div class="bg-softOat/70 border border-cocoa/10 rounded-2xl px-4 py-3 col-span-2 sm:col-span-1">
+              <div class="text-xs uppercase tracking-wider text-cocoa font-semibold">Color Balance</div>
+              <div class="font-display text-lg font-bold text-espresso">70% Cream / 22% Brown / 8% Warm</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Section 1: Color System & Ratio -->
+      <section class="bg-warmCream border border-cocoa/15 rounded-3xl p-6 sm:p-8 box-shadow-warm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amberHoney">01 • Color Architecture</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-espresso mt-1">Cream-Forward Palette & Role Map</h2>
+          </div>
+          <p class="text-sm text-cocoa max-w-md">
+            Warm cream stays dominant so golden-brown dough pops inside the box and stays calm under indoor or screen light.
+          </p>
+        </div>
+
+        <!-- Visual Ratio Bar -->
+        <div class="space-y-2">
+          <div class="flex justify-between text-xs font-semibold text-cocoa">
+            <span>Warm Cream Canvas (~68%)</span>
+            <span>Brown Structure (~24%)</span>
+            <span>Selective Warm (~8%)</span>
+          </div>
+          <div class="h-4 w-full rounded-full overflow-hidden flex border border-cocoa/20">
+            <div class="bg-warmCream w-[48%] h-full" title="#FBF4EA"></div>
+            <div class="bg-softOat w-[20%] h-full border-l border-cocoa/10" title="#F1E3CE"></div>
+            <div class="bg-espresso w-[16%] h-full" title="#3B2314"></div>
+            <div class="bg-cocoa w-[8%] h-full" title="#6E442B"></div>
+            <div class="bg-amberHoney w-[5%] h-full" title="#D97724"></div>
+            <div class="bg-terracotta w-[3%] h-full" title="#C85A32"></div>
+          </div>
+        </div>
+
+        <!-- Swatches Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Swatch 1 -->
+          <div class="rounded-2xl border border-cocoa/15 overflow-hidden bg-white/40 flex flex-col">
+            <div class="h-24 bg-warmCream border-b border-cocoa/10 p-4 flex items-end justify-between">
+              <span class="px-2.5 py-1 rounded-lg bg-espresso/10 text-espresso text-xs font-bold">Base • Primary</span>
+              <button onclick="copyHex('#FBF4EA')" class="text-xs font-mono font-semibold text-espresso bg-white/80 hover:bg-white px-2.5 py-1 rounded-lg border border-cocoa/15 transition">
+                #FBF4EA
+              </button>
+            </div>
+            <div class="p-4 space-y-1">
+              <h3 class="font-bold text-espresso">Primary Warm Cream</h3>
+              <p class="text-xs text-cocoa leading-relaxed">Main outer carton canvas, open breathing room, and calm table presence.</p>
+            </div>
+          </div>
+
+          <!-- Swatch 2 -->
+          <div class="rounded-2xl border border-cocoa/15 overflow-hidden bg-white/40 flex flex-col">
+            <div class="h-24 bg-softOat border-b border-cocoa/10 p-4 flex items-end justify-between">
+              <span class="px-2.5 py-1 rounded-lg bg-espresso/10 text-espresso text-xs font-bold">Base • Secondary</span>
+              <button onclick="copyHex('#F1E3CE')" class="text-xs font-mono font-semibold text-espresso bg-white/80 hover:bg-white px-2.5 py-1 rounded-lg border border-cocoa/15 transition">
+                #F1E3CE
+              </button>
+            </div>
+            <div class="p-4 space-y-1">
+              <h3 class="font-bold text-espresso">Soft Oat Cardstock</h3>
+              <p class="text-xs text-cocoa leading-relaxed">Inside-lid surface, side walls, and subtle tonal panels without heaviness.</p>
+            </div>
+          </div>
+
+          <!-- Swatch 3 -->
+          <div class="rounded-2xl border border-cocoa/15 overflow-hidden bg-white/40 flex flex-col">
+            <div class="h-24 bg-espresso p-4 flex items-end justify-between">
+              <span class="px-2.5 py-1 rounded-lg bg-warmCream/15 text-warmCream text-xs font-bold">Ink • Primary</span>
+              <button onclick="copyHex('#3B2314')" class="text-xs font-mono font-semibold text-warmCream bg-white/15 hover:bg-white/25 px-2.5 py-1 rounded-lg border border-warmCream/20 transition">
+                #3B2314
+              </button>
+            </div>
+            <div class="p-4 space-y-1">
+              <h3 class="font-bold text-espresso">Deep Espresso Roast</h3>
+              <p class="text-xs text-cocoa leading-relaxed">Headlines, snack names, tier numbers, and high-contrast readable copy.</p>
+            </div>
+          </div>
+
+          <!-- Swatch 4 -->
+          <div class="rounded-2xl border border-cocoa/15 overflow-hidden bg-white/40 flex flex-col">
+            <div class="h-24 bg-cocoa p-4 flex items-end justify-between">
+              <span class="px-2.5 py-1 rounded-lg bg-warmCream/15 text-warmCream text-xs font-bold">Structure • Secondary</span>
+              <button onclick="copyHex('#6E442B')" class="text-xs font-mono font-semibold text-warmCream bg-white/15 hover:bg-white/25 px-2.5 py-1 rounded-lg border border-warmCream/20 transition">
+                #6E442B
+              </button>
+            </div>
+            <div class="p-4 space-y-1">
+              <h3 class="font-bold text-espresso">Toasted Cocoa</h3>
+              <p class="text-xs text-cocoa leading-relaxed">Borders, dividers, secondary labels, and hand-drawn sketch outlines.</p>
+            </div>
+          </div>
+
+          <!-- Swatch 5 -->
+          <div class="rounded-2xl border border-cocoa/15 overflow-hidden bg-white/40 flex flex-col">
+            <div class="h-24 bg-amberHoney p-4 flex items-end justify-between">
+              <span class="px-2.5 py-1 rounded-lg bg-espresso/20 text-warmCream text-xs font-bold">Accent • Warm Spark</span>
+              <button onclick="copyHex('#D97724')" class="text-xs font-mono font-semibold text-warmCream bg-espresso/25 hover:bg-espresso/40 px-2.5 py-1 rounded-lg border border-warmCream/25 transition">
+                #D97724
+              </button>
+            </div>
+            <div class="p-4 space-y-1">
+              <h3 class="font-bold text-espresso">Warm Amber Honey</h3>
+              <p class="text-xs text-cocoa leading-relaxed">Underlines, share-tier tags, steam/sparkle strokes, and inside-lid cues.</p>
+            </div>
+          </div>
+
+          <!-- Swatch 6 -->
+          <div class="rounded-2xl border border-cocoa/15 overflow-hidden bg-white/40 flex flex-col">
+            <div class="h-24 bg-terracotta p-4 flex items-end justify-between">
+              <span class="px-2.5 py-1 rounded-lg bg-espresso/20 text-warmCream text-xs font-bold">Accent • Callout</span>
+              <button onclick="copyHex('#C85A32')" class="text-xs font-mono font-semibold text-warmCream bg-espresso/25 hover:bg-espresso/40 px-2.5 py-1 rounded-lg border border-warmCream/25 transition">
+                #C85A32
+              </button>
+            </div>
+            <div class="p-4 space-y-1">
+              <h3 class="font-bold text-espresso">Soft Terracotta</h3>
+              <p class="text-xs text-cocoa leading-relaxed">Sparing badge accents ("Friday Drop", "Share the Fare") and small dots.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Interactive Share Carton Mockup & Tier Visualizer -->
+      <section class="bg-warmCream border border-cocoa/15 rounded-3xl p-6 sm:p-8 box-shadow-warm space-y-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amberHoney">02 • Interactive Carton & Portion Preview</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-espresso mt-1">Explore Your Share Box System</h2>
+          </div>
+
+          <!-- Interactive Controls -->
+          <div class="flex flex-wrap gap-2">
+            <div class="inline-flex rounded-2xl bg-softOat p-1 border border-cocoa/15" role="group" aria-label="Snack selector">
+              <button onclick="setSnack('eggroll')" id="btn-eggroll" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-espresso text-warmCream transition">
+                Egg Rolls (3×3)
+              </button>
+              <button onclick="setSnack('puffpuff')" id="btn-puffpuff" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-cocoa hover:text-espresso transition">
+                Puff-Puff / Buns (5×5)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Multiplier Selector Buttons -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <button onclick="setTier('1x')" id="tier-1x" class="tier-btn rounded-2xl p-4 border-2 border-espresso bg-softOat text-left transition">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-xl font-bold text-espresso">1× Tier</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-espresso text-warmCream">1× Box</span>
+            </div>
+            <div class="text-xs text-cocoa mt-1" id="sub-1x">9 Egg Rolls • Duo / Solo</div>
+          </button>
+
+          <button onclick="setTier('2x')" id="tier-2x" class="tier-btn rounded-2xl p-4 border border-cocoa/20 bg-warmCream hover:bg-softOat/60 text-left transition">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-xl font-bold text-espresso">2× Tier</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-cocoa/15 text-espresso">2× Box</span>
+            </div>
+            <div class="text-xs text-cocoa mt-1" id="sub-2x">18 Egg Rolls • Roommates</div>
+          </button>
+
+          <button onclick="setTier('2.5x')" id="tier-2.5x" class="tier-btn rounded-2xl p-4 border border-cocoa/20 bg-warmCream hover:bg-softOat/60 text-left transition">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-xl font-bold text-espresso">2.5× Tier</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amberHoney/20 text-espresso">Uses 3× Box</span>
+            </div>
+            <div class="text-xs text-cocoa mt-1" id="sub-2.5x">22–23 Egg Rolls • Hangout</div>
+          </button>
+
+          <button onclick="setTier('3x')" id="tier-3x" class="tier-btn rounded-2xl p-4 border border-cocoa/20 bg-warmCream hover:bg-softOat/60 text-left transition">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-xl font-bold text-espresso">3× Tier</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-terracotta/20 text-espresso">3× Box</span>
+            </div>
+            <div class="text-xs text-cocoa mt-1" id="sub-3x">27 Egg Rolls • Full Squad</div>
+          </button>
+        </div>
+
+        <!-- Visual Mockup Stage -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-softOat/65 border border-cocoa/15 rounded-3xl p-6 sm:p-8">
+
+          <!-- Left: Interactive 3D Carton & Open Layout Tabs -->
+          <div class="lg:col-span-7 flex flex-col items-center space-y-4">
+            <!-- View Mode Toggle (3D Box vs Flat Top-Down) -->
+            <div class="w-full max-w-lg flex flex-wrap items-center justify-between gap-2">
+              <div class="inline-flex rounded-xl bg-warmCream p-1 border border-cocoa/15">
+                <button onclick="setViewMode('3d')" id="view-3d-btn" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-espresso text-warmCream transition">
+                  3D Carton Model
+                </button>
+                <button onclick="setViewMode('flat')" id="view-flat-btn" class="px-3 py-1.5 rounded-lg text-xs font-bold text-cocoa hover:text-espresso transition">
+                  Top-Down Grid View
+                </button>
+              </div>
+
+              <div id="controls-3d" class="flex items-center gap-2">
+                <button onclick="toggleLid()" id="lid-toggle-btn" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-amberHoney text-warmCream hover:opacity-95 transition shadow-sm">
+                  Close Lid
+                </button>
+                <button onclick="resetCamera()" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-warmCream border border-cocoa/20 text-espresso hover:bg-softOat transition">
+                  Reset Angle
+                </button>
+              </div>
+            </div>
+
+            <!-- 3D Three.js Canvas Container -->
+            <div id="stage-3d" class="w-full max-w-lg">
+              <div class="relative w-full h-[360px] sm:h-[400px] rounded-3xl border-2 border-espresso bg-gradient-to-b from-[#FBF4EA] to-[#EFE0CA] overflow-hidden shadow-md">
+                <canvas id="carton-3d-canvas" class="w-full h-full block cursor-grab active:cursor-grabbing"></canvas>
+                <!-- Subtle Overlay Badges -->
+                <div class="absolute top-3 left-3 flex items-center gap-2 pointer-events-none">
+                  <span id="badge-3d-tier" class="px-2.5 py-1 rounded-lg bg-espresso text-warmCream text-xs font-bold shadow-sm">1× Box</span>
+                  <span id="badge-3d-snack" class="px-2.5 py-1 rounded-lg bg-warmCream/90 border border-cocoa/20 text-espresso text-xs font-bold">9 Egg Rolls</span>
+                </div>
+                <div class="absolute bottom-3 inset-x-3 flex items-center justify-between text-[11px] font-semibold text-cocoa bg-warmCream/85 backdrop-blur-sm px-3 py-1.5 rounded-xl border border-cocoa/15 pointer-events-none">
+                  <span>Drag / swipe to rotate 360°</span>
+                  <span id="lid-status-hint">Lid Open • Showing Layers</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flat 2D Open Carton View -->
+            <div id="stage-flat" class="hidden w-full max-w-md">
+              <!-- Open Lid -->
+              <div class="bg-softOat border-2 border-espresso rounded-t-3xl p-5 sm:p-6 text-center relative shadow-sm">
+                <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-terracotta mb-1">
+                  <span>✦</span> Inside Lid Greeting <span>✦</span>
+                </div>
+                <p id="lid-quote" class="font-hand text-2xl sm:text-3xl font-bold text-espresso leading-snug">
+                  “Pass the box around—warm bites taste better with company.”
+                </p>
+                <div class="w-24 h-1.5 bg-amberHoney rounded-full mx-auto mt-2"></div>
+                <button onclick="cycleQuote()" class="mt-3 text-xs font-semibold text-cocoa hover:text-espresso underline underline-offset-4">
+                  Switch moment quote ↻
+                </button>
+              </div>
+
+              <!-- Carton Tray & Grid Preview -->
+              <div class="bg-warmCream border-x-2 border-b-2 border-espresso rounded-b-3xl p-5 sm:p-6 shadow-md relative">
+                <!-- Greaseproof Inner Liner -->
+                <div class="border border-dashed border-cocoa/35 rounded-2xl p-4 bg-[#FFFDF9]">
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-cocoa" id="grid-caption">
+                      Base Footprint: 3×3 Grid (9 per layer)
+                    </span>
+                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amberHoney text-warmCream" id="box-depth-badge">
+                      1× Depth
+                    </span>
+                  </div>
+
+                  <!-- Dynamic Snack Grid SVG -->
+                  <div id="snack-grid-container" class="grid grid-cols-3 gap-3 place-items-center py-2">
+                    <!-- Populated via JS -->
+                  </div>
+                </div>
+
+                <!-- Front Box Wall Label -->
+                <div class="mt-4 pt-3 border-t-2 border-espresso flex items-center justify-between gap-3">
+                  <div>
+                    <div class="flex items-center gap-2">
+                      <span id="front-snack-title" class="font-display text-xl sm:text-2xl font-bold text-espresso">Golden Egg Rolls</span>
+                      <span id="front-tier-pill" class="px-2.5 py-0.5 rounded-lg bg-espresso text-warmCream text-xs font-bold">1×</span>
+                    </div>
+                    <p class="text-xs text-cocoa mt-0.5">Fresh • Soft Inside • Crispy Outside • Greaseproof Lined</p>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <div class="font-display text-2xl font-bold text-terracotta" id="front-count-display">9 pcs</div>
+                    <div class="text-[11px] font-semibold text-cocoa" id="front-carton-note">In 1× Carton</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Carton Depth & Structural Notes -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="bg-warmCream border border-cocoa/15 rounded-2xl p-5 space-y-3">
+              <div class="text-xs font-bold uppercase tracking-wider text-amberHoney">Carton Depth Scaling</div>
+              <h3 class="font-display text-xl font-bold text-espresso" id="spec-title">1× Standard Share Carton</h3>
+              <p class="text-sm text-cocoa leading-relaxed" id="spec-desc">
+                Fixed footprint sized cleanly for a 3×3 arrangement of egg rolls or a 5×5 arrangement of puff-puff/buns—keeping items snug without crushing.
+              </p>
+
+              <!-- Side-view Depth Comparison Bars -->
+              <div class="pt-2 space-y-2.5">
+                <div class="flex items-center gap-3">
+                  <span class="w-14 text-xs font-bold text-espresso">1× Box</span>
+                  <div class="flex-1 bg-softOat rounded-lg h-5 p-0.5 border border-cocoa/15">
+                    <div class="bg-cocoa h-full rounded-md w-1/3"></div>
+                  </div>
+                  <span class="text-xs text-cocoa w-16 text-right">1× depth</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="w-14 text-xs font-bold text-espresso">2× Box</span>
+                  <div class="flex-1 bg-softOat rounded-lg h-5 p-0.5 border border-cocoa/15">
+                    <div class="bg-cocoa h-full rounded-md w-2/3"></div>
+                  </div>
+                  <span class="text-xs text-cocoa w-16 text-right">2× depth</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="w-14 text-xs font-bold text-espresso">3× Box</span>
+                  <div class="flex-1 bg-softOat rounded-lg h-5 p-0.5 border border-cocoa/15">
+                    <div class="bg-terracotta h-full rounded-md w-full"></div>
+                  </div>
+                  <span class="text-xs text-cocoa w-16 text-right">2.5× & 3×</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Packaging Sticker Preview -->
+            <div class="bg-warmCream border-2 border-espresso rounded-2xl p-4 flex items-center justify-between gap-4">
+              <div class="space-y-1">
+                <div class="inline-block px-2 py-0.5 rounded bg-terracotta text-warmCream text-[10px] font-bold uppercase tracking-wider">
+                  Friday Pre-Order Seal
+                </div>
+                <div class="font-display text-lg font-bold text-espresso" id="sticker-label">
+                  EGG ROLLS • TIER 1× (9 PCS)
+                </div>
+                <div class="text-xs text-cocoa">
+                  Pickup: Northgate / Southgate / Westgate • 5–7 PM
+                </div>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-softOat border border-cocoa/20 flex items-center justify-center shrink-0 font-display font-bold text-espresso text-lg" id="sticker-badge">
+                1×
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section 3: Typography & Moment Messaging -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Typography Hierarchy -->
+        <div class="bg-warmCream border border-cocoa/15 rounded-3xl p-6 sm:p-8 box-shadow-warm space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amberHoney">03 • Typography & Voice</span>
+            <h2 class="font-display text-2xl font-bold text-espresso mt-1">Warm Display + Clear Utility</h2>
+          </div>
+
+          <div class="space-y-4 divide-y divide-cocoa/10">
+            <div class="pt-1">
+              <div class="text-xs font-semibold text-cocoa uppercase tracking-wider">Display Serif • Fraunces</div>
+              <div class="font-display text-2xl sm:text-3xl font-bold text-espresso mt-1">
+                Sharing Is Caring.
+              </div>
+              <p class="text-xs text-cocoa mt-1">Soft, rounded serifs that feel homemade, welcoming, and nostalgic.</p>
+            </div>
+
+            <div class="pt-4">
+              <div class="text-xs font-semibold text-cocoa uppercase tracking-wider">Handwritten Accent • Caveat</div>
+              <div class="font-hand text-3xl font-bold text-terracotta mt-1">
+                “For late-night doomscrolling & Friday gist.”
+              </div>
+              <p class="text-xs text-cocoa mt-1">Used inside carton lids and small stickers to feel like a personal note.</p>
+            </div>
+
+            <div class="pt-4">
+              <div class="text-xs font-semibold text-cocoa uppercase tracking-wider">Body & Labels • Plus Jakarta Sans</div>
+              <div class="text-sm font-medium text-espresso mt-1">
+                Pre-order by Fri 12:00 PM • Cancel before 3:00 PM • Collect 5:00–7:00 PM at Northgate, Southgate, or Westgate.
+              </div>
+              <p class="text-xs text-cocoa mt-1">Crisp, friendly legibility for order forms, tier stickers, and gate instructions.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Everyday Moment Cards -->
+        <div class="bg-warmCream border border-cocoa/15 rounded-3xl p-6 sm:p-8 box-shadow-warm space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amberHoney">04 • Real-Life Contexts</span>
+            <h2 class="font-display text-2xl font-bold text-espresso mt-1">Designed for Where You Eat</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="bg-softOat/70 border border-cocoa/10 rounded-2xl p-4 space-y-1">
+              <div class="text-xs font-bold text-terracotta uppercase">Doomscrolling</div>
+              <p class="text-sm font-semibold text-espresso">“When the timeline is loud, keep warm puff-puff within reach.”</p>
+            </div>
+
+            <div class="bg-softOat/70 border border-cocoa/10 rounded-2xl p-4 space-y-1">
+              <div class="text-xs font-bold text-terracotta uppercase">Gossip & Catch-Ups</div>
+              <p class="text-sm font-semibold text-espresso">“Bring the buns. We have things to discuss.”</p>
+            </div>
+
+            <div class="bg-softOat/70 border border-cocoa/10 rounded-2xl p-4 space-y-1">
+              <div class="text-xs font-bold text-terracotta uppercase">Gaming & WFH</div>
+              <p class="text-sm font-semibold text-espresso">“Greaseproof-lined so controllers and keyboards stay clean.”</p>
+            </div>
+
+            <div class="bg-softOat/70 border border-cocoa/10 rounded-2xl p-4 space-y-1">
+              <div class="text-xs font-bold text-terracotta uppercase">Share the Fare</div>
+              <p class="text-sm font-semibold text-espresso">“One 2× or 3× box + one split delivery fee for the whole room.”</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Extended identity system -->
+  <style>
+    .id-wrap{max-width:72rem;margin:0 auto;padding:0 1rem 3rem;display:grid;gap:1.5rem}
+    .id-card{background:#FBF4EA;border:1px solid rgba(110,68,43,.15);border-radius:1.5rem;padding:1.5rem}
+    .id-card h2{font-family:Fraunces,serif;font-weight:700;font-size:1.6rem;margin-bottom:1rem}
+    .id-grid{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}
+    .id-tile{border-radius:1rem;padding:1.25rem;min-height:11rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;text-align:center;background:#F1E3CE;color:#3B2314}
+    .id-tile svg{width:4.5rem;height:4.5rem}
+    .dark{background:#3B2314;color:#FBF4EA}
+    .cream{background:#FBF4EA;border:2px dashed #6E442B}
+    .word{font-family:Fraunces,serif;font-weight:700;font-size:2.75rem;line-height:1;border-bottom:6px solid #D97724;border-radius:4px}
+    .note{font-family:Caveat,cursive;font-size:1.6rem;line-height:1.15}
+    .cap{font-size:.75rem;font-weight:600}
+    .pattern{height:11rem;border-radius:1rem;background-color:#F1E3CE;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' stroke='%236E442B' stroke-width='2' stroke-linecap='round'%3E%3Cellipse cx='20' cy='22' rx='13' ry='8' transform='rotate(-25 20 22)'/%3E%3Ccircle cx='60' cy='60' r='9'/%3E%3Cpath d='M58 14q-6 6 0 11t0 11' stroke='%23D97724'/%3E%3Cpath d='M18 55v12M12 61h12' stroke='%23C85A32'/%3E%3C/svg%3E")}
+  </style>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 32h44l-4 24H14z"/>
+      <path d="M14 32c0-12 16-12 18 0 2-12 18-12 18 0"/>
+      <path d="M26 6q-5 5 0 9M38 6q-5 5 0 9" stroke="#D97724"/>
+    </symbol>
+  </svg>
+
+  <div class="id-wrap">
+    <section class="id-card">
+      <h2>05 • Logo System</h2>
+      <div class="id-grid">
+        <div class="id-tile"><svg><use href="#mark"/></svg><span class="word">Dough</span><span class="cap">Primary lockup</span></div>
+        <div class="id-tile dark"><span class="word">Dough</span><span class="cap">Reversed wordmark</span></div>
+        <div class="id-tile cream"><svg><use href="#mark"/></svg><span class="cap">Share-box mark, for avatars and stamps</span></div>
+      </div>
+      <p class="text-sm text-cocoa mt-4">Keep clear space around the logo equal to the height of the “o”. Never stretch it, shadow it or place it on a busy photo. “Dough” is a working name.</p>
+    </section>
+
+    <section class="id-card">
+      <h2>06 • Pattern</h2>
+      <div class="pattern" role="img" aria-label="Repeating egg rolls, puff-puff, steam and sparkles"></div>
+      <p class="text-sm text-cocoa mt-4">Egg rolls, puff-puff, steam and sparkle. Use it on liner paper, bags and box sides, never behind small text.</p>
+    </section>
+
+    <section class="id-card">
+      <h2>07 • Applications</h2>
+      <div class="id-grid">
+        <div class="id-tile dark"><span class="cap">WEEKLY POST</span><span class="font-display text-2xl font-bold">Friday’s coming. Who’s in your box?</span><span class="cap">Order by 12:00 noon</span></div>
+        <div class="id-tile cream"><svg><use href="#mark"/></svg><span class="font-display text-xl font-bold">Pickup here</span><span class="cap">Friday • 5–7 PM</span></div>
+        <div class="id-tile" style="border-radius:50%;aspect-ratio:1;max-width:14rem;margin:auto;width:100%;background:#D97724"><span class="note">Share<br>the fare</span></div>
+        <div class="id-tile"><span class="cap">NAME STICKER</span><span class="note">For: ________</span><span class="cap">Snack • Tier • Gate</span></div>
+      </div>
+    </section>
+
+    <section class="id-card">
+      <h2>08 • Voice</h2>
+      <div class="id-grid text-sm">
+        <p><b>Order open</b><br>Friday’s coming. Who’s in your box?</p>
+        <p><b>Confirmed</b><br>You’re in. Pick up 5–7 PM at your gate.</p>
+        <p><b>Running late</b><br>Your box needs a little longer. We’ll send the new time shortly. Sorry for the wait.</p>
+      </div>
+    </section>
+
+    <section class="id-card">
+      <h2>09 • Do and Don’t</h2>
+      <div class="id-grid text-sm">
+        <ul class="space-y-2"><li>✓ Let cream take most of the space</li><li>✓ Show real hands sharing</li><li>✓ Keep one handwritten line per surface</li></ul>
+        <ul class="space-y-2"><li>✕ Small text in amber or terracotta</li><li>✕ Gradients on the logo</li><li>✕ Jokes in place of times or prices</li></ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- Toast Feedback for Hex Copy -->
+  <div id="toast" class="fixed bottom-5 right-5 bg-espresso text-warmCream px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-200">
+    Copied hex code!
+  </div>
+
+  <script>
+    let currentSnack = 'eggroll';
+    let currentTier = '1x';
+    let currentView = '3d';
+    let quoteIndex = 0;
+
+    // Three.js state variables
+    let scene, camera, renderer, cartonGroup, lidPivot, snacksGroup;
+    let isLidOpen = true;
+    let targetLidAngle = -1.75; // Open backwards
+    let currentLidAngle = -1.75;
+    let isDragging = false;
+    let prevPointer = { x: 0, y: 0 };
+    let targetRotation = { x: 0.48, y: -0.58 };
+    let currentRotation = { x: 0.48, y: -0.58 };
+
+    const quotes = [
+      '“Pass the box around—warm bites taste better with company.”',
+      '“When the timeline is loud, keep warm puff-puff within reach.”',
+      '“Bring the buns. We have things to discuss.”',
+      '“Greaseproof-lined so controllers and keyboards stay clean.”'
+    ];
+
+    const tiers = {
+      '1x':   { egg: '9',     puff: '25',    group: 'Duo / Solo', carton: '1× Box', depth: '1× Depth', title: '1× Standard Share Carton' },
+      '2x':   { egg: '18',    puff: '50',    group: 'Roommates',  carton: '2× Box', depth: '2× Depth', title: '2× Deep Share Carton' },
+      '2.5x': { egg: '22–23', puff: '62–63', group: 'Hangout',    carton: '3× Box', depth: '3× Depth', title: '2.5× Order in a 3× Carton' },
+      '3x':   { egg: '27',    puff: '75',    group: 'Full Squad', carton: '3× Box', depth: '3× Depth', title: '3× Squad Share Carton' }
+    };
+
+    function copyHex(hex) {
+      const show = (msg) => {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.style.opacity = '1';
+        clearTimeout(toast.timer);
+        toast.timer = setTimeout(() => { toast.style.opacity = '0'; }, 1600);
+      };
+      if (!navigator.clipboard) return show(hex);
+      navigator.clipboard.writeText(hex).then(() => show('Copied ' + hex), () => show(hex));
+    }
+
+    function cycleQuote() {
+      quoteIndex = (quoteIndex + 1) % quotes.length;
+      document.getElementById('lid-quote').textContent = quotes[quoteIndex];
+    }
+
+    function setSnack(snack) {
+      currentSnack = snack;
+      ['eggroll', 'puffpuff'].forEach((k) => {
+        document.getElementById('btn-' + k).className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition ' +
+          (k === snack ? 'bg-espresso text-warmCream' : 'text-cocoa hover:text-espresso');
+      });
+      renderUI();
+    }
+
+    function setTier(tier) {
+      currentTier = tier;
+      Object.keys(tiers).forEach((k) => {
+        document.getElementById('tier-' + k).className = 'tier-btn rounded-2xl p-4 text-left transition ' +
+          (k === tier ? 'border-2 border-espresso bg-softOat' : 'border border-cocoa/20 bg-warmCream hover:bg-softOat/60');
+      });
+      renderUI();
+    }
+
+    function renderUI() {
+      const isEgg = currentSnack === 'eggroll';
+      const meta = tiers[currentTier];
+      const count = isEgg ? meta.egg : meta.puff;
+      const countText = count + ' pcs';
+      const snackUpper = isEgg ? 'EGG ROLLS' : 'PUFF-PUFF / BUNS';
+      const set = (id, text) => { document.getElementById(id).textContent = text; };
+
+      Object.entries(tiers).forEach(([k, t]) => {
+        set('sub-' + k, `${isEgg ? t.egg + ' Egg Rolls' : t.puff + ' Puff/Buns'} • ${t.group}`);
+      });
+      set('front-snack-title', isEgg ? 'Golden Egg Rolls' : 'Golden Puff-Puff / Buns');
+      set('front-tier-pill', currentTier.replace('x', '×'));
+      set('front-count-display', countText);
+      set('front-carton-note', 'In ' + meta.carton.replace('Box', 'Carton'));
+      set('grid-caption', `Base Footprint: ${isEgg ? '3×3 Grid (9' : '5×5 Grid (25'} per layer)`);
+      set('box-depth-badge', meta.depth);
+      set('spec-title', meta.title);
+      document.getElementById('sticker-label').textContent = `${snackUpper} • TIER ${currentTier} (${countText.toUpperCase()})`;
+      document.getElementById('sticker-badge').textContent = currentTier;
+
+      // Update 3D overlay pills
+      const badge3dTier = document.getElementById('badge-3d-tier');
+      const badge3dSnack = document.getElementById('badge-3d-snack');
+      if (badge3dTier) badge3dTier.textContent = currentTier === '2.5x' ? '3× Box (2.5× Order)' : meta.carton;
+      if (badge3dSnack) badge3dSnack.textContent = `${countText} ${isEgg ? 'Egg Rolls' : 'Puff/Buns'}`;
+
+      // Render 3x3 or 5x5 golden dough grid
+      const container = document.getElementById('snack-grid-container');
+      container.className = `grid ${isEgg ? 'grid-cols-3 gap-3' : 'grid-cols-5 gap-2'} place-items-center py-2`;
+      if (isEgg) {
+        container.innerHTML = Array.from({ length: 9 }).map(() => `
+          <div class="w-16 h-10 rounded-full bg-gradient-to-br from-[#EAA043] via-[#CE7222] to-[#9F4E12] border border-[#7A3508]/35 shadow-inner"></div>
+        `).join('');
+      } else {
+        container.innerHTML = Array.from({ length: 25 }).map(() => `
+          <div class="w-8 h-8 rounded-full bg-gradient-to-br from-[#EAA043] via-[#CE7222] to-[#9F4E12] border border-[#7A3508]/35 shadow-inner"></div>
+        `).join('');
+      }
+
+      // Rebuild 3D carton geometry if initialized
+      if (scene) {
+        build3DCarton();
+      }
+    }
+
+    function setViewMode(mode) {
+      currentView = mode;
+      const is3D = mode === '3d';
+      document.getElementById('stage-3d').classList.toggle('hidden', !is3D);
+      document.getElementById('stage-flat').classList.toggle('hidden', is3D);
+      document.getElementById('controls-3d').classList.toggle('hidden', !is3D);
+
+      document.getElementById('view-3d-btn').className = is3D
+        ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-espresso text-warmCream transition'
+        : 'px-3 py-1.5 rounded-lg text-xs font-bold text-cocoa hover:text-espresso transition';
+      document.getElementById('view-flat-btn').className = !is3D
+        ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-espresso text-warmCream transition'
+        : 'px-3 py-1.5 rounded-lg text-xs font-bold text-cocoa hover:text-espresso transition';
+
+      if (is3D && renderer) {
+        resize3DCanvas();
+      }
+    }
+
+    function toggleLid() {
+      isLidOpen = !isLidOpen;
+      targetLidAngle = isLidOpen ? -1.75 : 0;
+      document.getElementById('lid-toggle-btn').textContent = isLidOpen ? 'Close Lid' : 'Open Lid';
+      document.getElementById('lid-status-hint').textContent = isLidOpen
+        ? 'Lid Open • Showing Layers'
+        : 'Lid Closed • Showing Top Branding';
+    }
+
+    function resetCamera() {
+      targetRotation = { x: 0.48, y: -0.58 };
+    }
+
+    // Create procedural canvas textures for lid top, inside lid, and front label
+    function createBrandTexture(type) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512;
+      canvas.height = 512;
+      const ctx = canvas.getContext('2d');
+
+      if (type === 'lidTop') {
+        ctx.fillStyle = '#FBF4EA';
+        ctx.fillRect(0, 0, 512, 512);
+
+        // Outer espresso border
+        ctx.strokeStyle = '#3B2314';
+        ctx.lineWidth = 14;
+        ctx.strokeRect(24, 24, 464, 464);
+
+        // Inner cocoa rule
+        ctx.strokeStyle = '#6E442B';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(38, 38, 436, 436);
+
+        // Terracotta Friday Drop Pill
+        ctx.fillStyle = '#C85A32';
+        ctx.beginPath();
+        ctx.roundRect(146, 76, 220, 42, 21);
+        ctx.fill();
+        ctx.fillStyle = '#FBF4EA';
+        ctx.font = 'bold 20px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('FRIDAY SHARE DROP', 256, 104);
+
+        // Main Headline
+        ctx.fillStyle = '#3B2314';
+        ctx.font = 'bold 54px Georgia, serif';
+        ctx.fillText('Sharing Is', 256, 205);
+        ctx.fillText('Caring.', 256, 268);
+
+        // Warm amber underline
+        ctx.fillStyle = '#D97724';
+        ctx.beginPath();
+        ctx.roundRect(166, 292, 180, 10, 5);
+        ctx.fill();
+
+        // Snack & Tier Subtitle
+        const isEgg = currentSnack === 'eggroll';
+        const label = isEgg ? 'EGG ROLLS' : 'PUFF-PUFF & BUNS';
+        ctx.fillStyle = '#6E442B';
+        ctx.font = 'bold 24px sans-serif';
+        ctx.fillText(`${label} • ${currentTier.toUpperCase()}`, 256, 355);
+
+        // Bottom gate note
+        ctx.fillStyle = '#3B2314';
+        ctx.font = '600 18px sans-serif';
+        ctx.fillText('Northgate • Southgate • Westgate', 256, 425);
+      } else if (type === 'lidInside') {
+        ctx.fillStyle = '#F1E3CE';
+        ctx.fillRect(0, 0, 512, 512);
+
+        ctx.strokeStyle = '#6E442B';
+        ctx.setLineDash([10, 8]);
+        ctx.lineWidth = 4;
+        ctx.strokeRect(30, 30, 452, 452);
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = '#C85A32';
+        ctx.font = 'bold 20px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('✦  AT HOME & WITH FRIENDS  ✦', 256, 110);
+
+        ctx.fillStyle = '#3B2314';
+        ctx.font = 'italic bold 36px Georgia, serif';
+        ctx.fillText('“Pass the box around—', 256, 220);
+        ctx.fillText('warm bites taste better', 256, 270);
+        ctx.fillText('with good company.”', 256, 320);
+
+        ctx.fillStyle = '#D97724';
+        ctx.beginPath();
+        ctx.roundRect(176, 355, 160, 8, 4);
+        ctx.fill();
+
+        ctx.fillStyle = '#6E442B';
+        ctx.font = '600 19px sans-serif';
+        ctx.fillText('Greaseproof Lined • Made Fresh Friday', 256, 420);
+      } else if (type === 'frontWall') {
+        ctx.fillStyle = '#FBF4EA';
+        ctx.fillRect(0, 0, 512, 256);
+
+        ctx.fillStyle = '#3B2314';
+        ctx.fillRect(0, 0, 512, 16);
+        ctx.fillRect(0, 240, 512, 16);
+
+        const isEgg = currentSnack === 'eggroll';
+        const title = isEgg ? 'EGG ROLLS' : 'PUFF-PUFF / BUNS';
+        ctx.fillStyle = '#3B2314';
+        ctx.font = 'bold 34px sans-serif';
+        ctx.textAlign = 'left';
+        ctx.fillText(title, 32, 118);
+
+        ctx.fillStyle = '#6E442B';
+        ctx.font = '600 22px sans-serif';
+        ctx.fillText('Freshly Fried • Share Carton', 32, 165);
+
+        // Tier Sticker Badge on Right
+        ctx.fillStyle = currentTier === '2.5x' || currentTier === '3x' ? '#C85A32' : '#D97724';
+        ctx.beginPath();
+        ctx.roundRect(365, 58, 115, 130, 20);
+        ctx.fill();
+
+        ctx.fillStyle = '#FBF4EA';
+        ctx.font = 'bold 42px Georgia, serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(currentTier, 422, 125);
+
+        ctx.font = 'bold 18px sans-serif';
+        ctx.fillText('TIER', 422, 162);
+      }
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.anisotropy = 4;
+      return tex;
+    }
+
+    function init3D() {
+      const canvas = document.getElementById('carton-3d-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+
+      scene = new THREE.Scene();
+
+      const width = canvas.parentElement.clientWidth || 480;
+      const height = canvas.parentElement.clientHeight || 380;
+
+      camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100);
+      camera.position.set(0, 1.2, 7.6);
+
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      renderer.setSize(width, height);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+      // Warm studio lighting
+      const ambientLight = new THREE.AmbientLight(0xfff5e8, 0.78);
+      scene.add(ambientLight);
+
+      const keyLight = new THREE.DirectionalLight(0xfff1dc, 0.85);
+      keyLight.position.set(4, 7, 5);
+      keyLight.castShadow = true;
+      scene.add(keyLight);
+
+      const fillLight = new THREE.DirectionalLight(0xf3d4b0, 0.35);
+      fillLight.position.set(-5, 3, -4);
+      scene.add(fillLight);
+
+      cartonGroup = new THREE.Group();
+      scene.add(cartonGroup);
+
+      build3DCarton();
+      setupPointerControls(canvas);
+      window.addEventListener('resize', resize3DCanvas);
+      animate3D();
+    }
+
+    function build3DCarton() {
+      if (!cartonGroup) return;
+
+      // Clear previous meshes
+      while (cartonGroup.children.length > 0) {
+        cartonGroup.remove(cartonGroup.children[0]);
+      }
+
+      // Footprint stays constant; height scales by physical carton (1x, 2x, 3x; 2.5x uses 3x box)
+      const boxW = 3.0;
+      const boxD = 3.0;
+      const baseH = 0.72;
+      const depthMultiplier = currentTier === '1x' ? 1 : currentTier === '2x' ? 2 : 3;
+      const boxH = baseH * depthMultiplier;
+      const wallT = 0.07;
+
+      const creamMat = new THREE.MeshStandardMaterial({ color: 0xfbf4ea, roughness: 0.78 });
+      const oatMat = new THREE.MeshStandardMaterial({ color: 0xf1e3ce, roughness: 0.82 });
+      const espressoTrimMat = new THREE.MeshStandardMaterial({ color: 0x3b2314, roughness: 0.65 });
+      const frontLabelMat = new THREE.MeshStandardMaterial({ map: createBrandTexture('frontWall'), roughness: 0.75 });
+      const lidTopMat = new THREE.MeshStandardMaterial({ map: createBrandTexture('lidTop'), roughness: 0.72 });
+      const lidInsideMat = new THREE.MeshStandardMaterial({ map: createBrandTexture('lidInside'), roughness: 0.8 });
+
+      const trayGroup = new THREE.Group();
+      // Center vertically slightly lower so open lid stays in frame
+      const yOffset = -boxH * 0.42;
+      trayGroup.position.y = yOffset;
+
+      // Bottom base
+      const bottomMesh = new THREE.Mesh(new THREE.BoxGeometry(boxW, wallT, boxD), creamMat);
+      bottomMesh.position.y = wallT / 2;
+      bottomMesh.receiveShadow = true;
+      trayGroup.add(bottomMesh);
+
+      // Greaseproof inner liner floor
+      const linerMat = new THREE.MeshStandardMaterial({ color: 0xfffdf8, roughness: 0.55 });
+      const floorLiner = new THREE.Mesh(new THREE.BoxGeometry(boxW - wallT * 2.2, 0.015, boxD - wallT * 2.2), linerMat);
+      floorLiner.position.y = wallT + 0.01;
+      trayGroup.add(floorLiner);
+
+      // Front wall (with branded front texture on outer +Z face)
+      const frontMaterials = [creamMat, creamMat, espressoTrimMat, creamMat, frontLabelMat, oatMat];
+      const frontWall = new THREE.Mesh(new THREE.BoxGeometry(boxW, boxH, wallT), frontMaterials);
+      frontWall.position.set(0, boxH / 2, boxD / 2 - wallT / 2);
+      frontWall.castShadow = true;
+      trayGroup.add(frontWall);
+
+      // Back wall
+      const backWall = new THREE.Mesh(new THREE.BoxGeometry(boxW, boxH, wallT), creamMat);
+      backWall.position.set(0, boxH / 2, -boxD / 2 + wallT / 2);
+      backWall.castShadow = true;
+      trayGroup.add(backWall);
+
+      // Left & Right walls
+      const sideGeo = new THREE.BoxGeometry(wallT, boxH, boxD - wallT * 2);
+      const leftWall = new THREE.Mesh(sideGeo, creamMat);
+      leftWall.position.set(-boxW / 2 + wallT / 2, boxH / 2, 0);
+      leftWall.castShadow = true;
+      trayGroup.add(leftWall);
+
+      const rightWall = new THREE.Mesh(sideGeo, creamMat);
+      rightWall.position.set(boxW / 2 - wallT / 2, boxH / 2, 0);
+      rightWall.castShadow = true;
+      trayGroup.add(rightWall);
+
+      // Populate golden-brown snacks inside the carton
+      snacksGroup = new THREE.Group();
+      const isEgg = currentSnack === 'eggroll';
+      const gridN = isEgg ? 3 : 5;
+      const layerCount = currentTier === '1x' ? 1 : currentTier === '2x' ? 2 : 3;
+      const fillFraction = currentTier === '2.5x' ? 0.5 : 1.0; // Top layer half-filled on 2.5x inside 3x box
+
+      const doughMat1 = new THREE.MeshStandardMaterial({ color: 0xd67422, roughness: 0.52 });
+      const doughMat2 = new THREE.MeshStandardMaterial({ color: 0xc46218, roughness: 0.56 });
+
+      const usableSpan = boxW - 0.55;
+      const step = usableSpan / (gridN - 1);
+      const layerHeight = (boxH - 0.16) / 3 * (3 / depthMultiplier);
+
+      for (let layer = 0; layer < layerCount; layer++) {
+        const yPos = 0.28 + layer * (baseH * 0.88);
+        const totalInGrid = gridN * gridN;
+        const maxItemsInLayer = layer === layerCount - 1
+          ? Math.round(totalInGrid * fillFraction)
+          : totalInGrid;
+
+        // Add greaseproof sheet divider between stacked layers
+        if (layer > 0) {
+          const sheet = new THREE.Mesh(
+            new THREE.BoxGeometry(boxW - 0.24, 0.012, boxD - 0.24),
+            linerMat
+          );
+          sheet.position.y = yPos - 0.24;
+          snacksGroup.add(sheet);
+        }
+
+        let placed = 0;
+        for (let r = 0; r < gridN; r++) {
+          for (let c = 0; c < gridN; c++) {
+            if (placed >= maxItemsInLayer) break;
+            placed++;
+
+            const radius = isEgg ? 0.34 : 0.21;
+            const geo = new THREE.SphereGeometry(radius, 18, 14);
+            if (isEgg) {
+              geo.scale(1.0, 0.86, 1.12);
+            } else {
+              geo.scale(1.0, 0.92, 1.0);
+            }
+            const mesh = new THREE.Mesh(geo, (r + c) % 2 === 0 ? doughMat1 : doughMat2);
+            mesh.position.set(
+              -usableSpan / 2 + c * step,
+              yPos,
+              -usableSpan / 2 + r * step
+            );
+            mesh.castShadow = true;
+            snacksGroup.add(mesh);
+          }
+        }
+
+        // Top protective greaseproof cushion sheet on 2.5x inside 3x carton
+        if (currentTier === '2.5x' && layer === layerCount - 1) {
+          const topCushion = new THREE.Mesh(
+            new THREE.BoxGeometry(boxW - 0.22, 0.015, boxD - 0.22),
+            linerMat
+          );
+          topCushion.position.y = yPos + 0.26;
+          snacksGroup.add(topCushion);
+        }
+      }
+
+      trayGroup.add(snacksGroup);
+
+      // Hinged Lid at Back Top Edge
+      lidPivot = new THREE.Group();
+      lidPivot.position.set(0, boxH, -boxD / 2 + wallT / 2);
+
+      // BoxGeometry materials: [+X, -X, +Y (Top), -Y (Inside), +Z, -Z]
+      const lidMaterials = [espressoTrimMat, espressoTrimMat, lidTopMat, lidInsideMat, espressoTrimMat, espressoTrimMat];
+      const lidMesh = new THREE.Mesh(new THREE.BoxGeometry(boxW + 0.04, wallT, boxD + 0.04), lidMaterials);
+      lidMesh.position.set(0, wallT / 2, boxD / 2 - wallT / 2);
+      lidMesh.castShadow = true;
+
+      // Front tuck lip on lid
+      const tuckLip = new THREE.Mesh(new THREE.BoxGeometry(boxW, 0.16, 0.05), espressoTrimMat);
+      tuckLip.position.set(0, -0.06, boxD - 0.03);
+      lidMesh.add(tuckLip);
+
+      lidPivot.add(lidMesh);
+      lidPivot.rotation.x = currentLidAngle;
+      trayGroup.add(lidPivot);
+
+      cartonGroup.add(trayGroup);
+    }
+
+    function setupPointerControls(canvas) {
+      const onDown = (x, y) => {
+        isDragging = true;
+        prevPointer = { x, y };
+      };
+      const onMove = (x, y) => {
+        if (!isDragging) return;
+        const dx = x - prevPointer.x;
+        const dy = y - prevPointer.y;
+        targetRotation.y += dx * 0.01;
+        targetRotation.x = Math.max(-0.2, Math.min(1.25, targetRotation.x + dy * 0.008));
+        prevPointer = { x, y };
+      };
+      const onUp = () => {
+        isDragging = false;
+      };
+
+      canvas.addEventListener('mousedown', (e) => onDown(e.clientX, e.clientY));
+      window.addEventListener('mousemove', (e) => onMove(e.clientX, e.clientY));
+      window.addEventListener('mouseup', onUp);
+
+      canvas.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) {
+          onDown(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+      canvas.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 1) {
+          onMove(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+      canvas.addEventListener('touchend', onUp);
+    }
+
+    function resize3DCanvas() {
+      const canvas = document.getElementById('carton-3d-canvas');
+      if (!canvas || !renderer || !camera) return;
+      const parent = canvas.parentElement;
+      const width = parent.clientWidth;
+      const height = parent.clientHeight;
+      if (width > 0 && height > 0) {
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+        renderer.setSize(width, height);
+      }
+    }
+
+    function animate3D() {
+      requestAnimationFrame(animate3D);
+      if (!renderer || !scene || !camera) return;
+
+      // Smooth damping for rotation & lid hinge
+      currentRotation.x += (targetRotation.x - currentRotation.x) * 0.1;
+      currentRotation.y += (targetRotation.y - currentRotation.y) * 0.1;
+
+      if (cartonGroup) {
+        cartonGroup.rotation.x = currentRotation.x;
+        cartonGroup.rotation.y = currentRotation.y;
+      }
+
+      if (lidPivot) {
+        currentLidAngle += (targetLidAngle - currentLidAngle) * 0.12;
+        lidPivot.rotation.x = currentLidAngle;
+      }
+
+      renderer.render(scene, camera);
+    }
+
+    window.onload = function () {
+      renderUI();
+      init3D();
+    };
+  </script>
+</body>
+</html>
